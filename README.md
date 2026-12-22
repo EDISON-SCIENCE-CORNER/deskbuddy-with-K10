@@ -87,10 +87,7 @@ PLA or PETG, 0.2 mm layers, 3 walls, 15 % infill, **no supports**.
 
 When the alarm is beeping, press A or B once to silence it.
 
-## 🙏 Credits
 
-- Retro Game Clock faces by [TechTalkies](https://github.com/TechTalkies/Retro-Game-Clock)
-- DeskBuddy by Edison Science Corner
 
 ## ☕ Support
 
